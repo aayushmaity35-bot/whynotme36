@@ -1,0 +1,174 @@
+# practical 1
+
+What are the general steps to install Red Hat Linux?
+Answer: The general steps to install Red Hat Linux are:
+-Download the ISO file Download the Red Hat Enterprise Linux ISO from the official website.
+-Create bootable media Create a bootable USB drive or set up a virtual machine and attach the ISO file.
+-Boot the system Restart the system and boot using the USB drive or ISO file.
+-Start the installer Select the option to install Red Hat Enterprise Linux from the menu.
+-Select language Choose the preferred language for installation.
+-Configure installation settings
+Select installation destination (disk)
+Configure network settings (if required)
+-Set passwords and user
+Set root password
+Create a user account
+-Begin installation Click on “Begin Installation” after configuration.
+-Reboot system Restart the system after installation is complete.
+
+# practical 2 linux command working with directories 
+
+pwd
+ls
+mkdir demo
+cd demo
+touch file1.txt
+vi file1.txt
+cat file1.txt
+head file1.txt
+tail file1.txt
+cp file1.txt file2.txt
+mv file2.txt newfile.txt
+more newfile.txt
+less newfile.txt
+cd ..tsf
+rmdir demo
+
+`pwd`: Displays the current working directory.
+`ls`: Lists files and directories.
+`mkdir`: Creates a new directory.
+`cd`: Changes the current directory.
+`touch`: Creates an empty file.
+`vi`: Edits a file.
+`cat`: Displays the content of a file.
+`head`: Shows the beginning of a file.
+`tail`: Shows the end of a file.
+`cp`: Copies a file.
+`mv`: Moves or renames a file.
+`more`: Displays a file page by page.
+`less`: Displays a file with scrolling.
+`rmdir`: Removes an empty directory.
+
+
+#practical 3 execute linux commands 
+
+echo "hello world" > file1.txt
+ps
+top (press q)
+sleep 100 &
+ps
+kill <PID> (76)
+sleep 100 (ctrl z)
+bg
+fg
+grep "hello" file1.txt 
+locate file1.txt(may not : ignore)
+find . -name "file1.txt"
+uptime
+who
+whoami
+uname
+man ls (press q)
+df
+du
+free
+whereis ls
+which ls
+tar -cvf archive.tar file1.txt
+tar -xvf archive.tar
+gzip file1.txt
+gunzip file1.txt.gz
+
+The `ps` command shows running processes.
+The `top` command displays real-time system processes.
+The `kill` command terminates a process using PID.
+The `pkill` command terminates process by name.
+The `bg` command sends process to background.
+The `fg` command brings process to foreground.
+The `grep` command searches text in file.
+The `locate` command finds file quickly using database.
+The `find` command searches file in directories.
+The `uptime` command shows system running time.
+The `who` command shows logged-in users.
+The `whoami` command shows current user.
+The `uname` command displays system information.
+The `man` command shows manual of command.
+The `df` command displays disk space usage.
+The `du` command shows directory size.
+The `free` command shows memory usage.
+The `whereis` command finds binary/source of command.
+The `which` command shows command path.
+The `tar` command creates/extracts archive.
+The `gzip` command compresses file.
+The `gunzip` command decompresses file.
+
+
+#practical 4 commands in DOS
+
+date
+time
+prompt Hello
+md demo
+cd demo
+echo Hello World > file1.txt
+type file1.txt
+copy file1.txt file2.txt
+move file2.txt D:\
+cd ..
+rd demo
+path
+chkdsk
+cls
+del file1.txt
+format D:
+xcopy demo D:\demo /s
+defrag D:
+
+`date`: Displays or changes the system date.
+`time`: Displays or changes the system time.
+`prompt`: Changes the command prompt display.
+`md`: Creates a directory.
+`cd`: Changes the directory.
+`echo`: Creates a file or displays text.
+`type`: Displays the content of a file.
+`copy`: Copies a file.
+`move`: Moves a file.
+`rd`: Removes a directory.
+`path`: Displays the system path.
+`chkdsk`: Checks for disk errors.
+`cls`: Clears the screen.
+`del`: Deletes a file.
+`format`: Formats a disk.
+`xcopy`: Copies folders and subfolders.
+`defrag`: Defragments the disk.
+
+#prctical 5 command prompts 
+
+echo Hello World > file1.txt
+echo Hello OS > file2.txt
+type file1.txt
+fc file1.txt file2.txt
+find "Hello" file1.txt
+ren file1.txt newfile.txt
+ver
+set name=Aayush
+echo %name%
+doskey /history
+edit newfile.txt
+diskcomp A: B:
+diskcopy A: B:
+diskpart
+echo Practical Completed
+
+`echo`: Displays text or creates a file.
+`type`: Displays the content of a file.
+`fc`: Compares two files.
+`find`: Searches for text in a file.
+`ren`: Renames a file.
+`ver`: Displays the version of the operating system.
+`set`: Sets an environment variable.
+`doskey`: Shows the command history.
+`edit`: Opens a text editor.
+`diskcomp`: Compares disks.
+`diskcopy`: Copies a disk.
+`diskpart`: Manages disk partitions.
